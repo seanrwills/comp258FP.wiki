@@ -9,7 +9,7 @@ http://blog.udacity.com/2015/06/a-beginners-git-github-tutorial.html
 https://www.codecademy.com/learn/learn-git  
 https://github.com/benrbray/AdamBots-FIRST-2013-Robot-Code/wiki/How-To-Use-Git-&-Integrate-Git-With-NetBeans  
  
-##**Resources  **
+##**Resources**
 ### Mouse Click Event
 [Double-click item in a list](http://www.java2s.com/Tutorial/Java/0240__Swing/Selectioneventfordoubleclickinganiteminthelist.htm)
 

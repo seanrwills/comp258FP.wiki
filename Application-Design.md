@@ -1,4 +1,4 @@
-# Working Title: BISM (Business Information Systems Messenger)
+# Working Title: Business Information Systems Messenger (BISM)
 
 ###Description
 
